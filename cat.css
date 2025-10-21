@@ -1,0 +1,64 @@
+body {
+      background-color: #0b0b0b;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .bulb img, .cat img {
+      width: 100px;
+      height: 100px;
+    }
+
+    .switchboard {
+      background-color: #425a73;
+      width: 180px;
+      border-radius: 12px;
+      margin: 30px auto;
+      padding: 15px;
+      box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+    }
+
+    #switchStatus {
+      color: white;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    /* Button colors */
+    #offSwitch {
+      background-color: #e12d39;
+      color: white;
+    }
+
+    #onSwitch {
+      background-color: #22c55e;
+      color: white;
+    }
+
+    /* Hover effects */
+    #offSwitch:hover {
+      background-color: #c10d26;
+      transform: scale(1.1);
+    }
+
+    #onSwitch:hover {
+      background-color: #12823f;
+      transform: scale(1.1);
+    }
+
+    .img {
+      display: block;
+      margin: 0 auto;
+    }
